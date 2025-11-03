@@ -2,6 +2,7 @@
 
 **Microservice:**
 - là một kiểu phát triển phần mềm, trong đó một ứng dụng lớn được xây dựng dưới dạng một tập hợp các dịch vụ nhỏ, độc lập, có khả năng triển khai, quản lý và vận hành riêng biệt.
+
 **Hạ tầng k8s:**
 ![K8s Cluster](assets\images\k8s_cluster.png)
 - Control Plane: bộ não của k8s, nới quản lí toàn bộ cụm, quyết định nơi chạy ứng dụng và giám sát trạng thái hệ thống.
